@@ -35,21 +35,21 @@ const PORTFOLIO = {
     { role: "Anggota Organisasi", place: "Himpunan Teknik Informatika", period: "2022 - 2024", desc: "Mengelola kegiatan dan sumber daya manusia(SDM) organisasi." }
   ],
   projects: [
-    { id: "web-sekolah", name: "Website Sekolah", image: "assets/images/projects/Project1.png", gallery: [
+    { id: "web-sekolah", name: "Website Sekolah", image: "assets/images/projects/project_1.png", gallery: [
+    "assets/images/projects/project_1.png",
     "assets/images/projects/Project1.png",
-    "assets/images/projects/Project1.png",
-    "assets/images/projects/Project1.png"
-  ], desc: "Website Sistem Pendukung Keputusan Penilaian Kompetensi Guru .", long: "Website Sistem Pendukung Keputusan Penilaian Kompetensi Guru yang responsif dengan halaman dashboard, kriteria, Kelompok kriteria, dan informasi data guru.", tech: ["HTML", "CSS", "JavaScript"], demo: "#", github: "https://github.com/username/web-sekolah" },
-    { id: "apk-ingatin", name: "aplikasi ingatin", image: "assets/images/projects/project2.png",gallery: [
+    "assets/images/projects/project_2.png"
+  ], desc: "Website Sistem Pendukung Keputusan Penilaian Kompetensi Guru .", long: "Ini adalah halaman login dari SI AJEN, website yang saya bangun sebagai proyek skripsi. Sistemnya membantu sekolah menilai dan meranking kompetensi guru secara objektif, menggunakan metode Multi-Attribute Utility Theory (MAUT)", tech: ["HTML", "CSS", "JavaScript"], demo: "#", github: "https://github.com/username/web-sekolah" },
+    { id: "apk-ingatin", name: "aplikasi ingatin", image: "assets/images/projects/project2_1.png",gallery: [
+    "assets/images/projects/project2_1.png",
     "assets/images/projects/project2.png",
-    "assets/images/projects/project2.png",
-    "assets/images/projects/project2.png"
-  ], desc: "Aplikasi pengingat tugas .", long: "Aplikasi Pengingat tugas dengan fitur notifikasi alarem.", tech: ["AndroidStudio","PHP", "JavaScript"], demo: "#", github: "https://github.com/username/toko-online" },
-    { id: "web-sembako", name: "website kasir toko sembako", image: "assets/images/projects/project3.png",gallery: [
-    "assets/images/projects/project2.png",
+    "assets/images/projects/project2_2.png"
+  ], desc: "Aplikasi pengingat tugas .", long: "Ingatin adalah aplikasi Android yang saya buat sebagai proyek tugas kuliah untuk membantu mahasiswa mengelola kesibukan akademiknya biar hidup lebih tenang. Di dalamnya ada fitur pencatatan tugas, jadwal mata kuliah, dan notifikasi pengingat yang muncul ketika deadline tugas sudah mendekat, jadi tidak ada lagi tugas yang terlewat. Tampilan halaman login-nya saya buat simpel dan bersih dengan warna biru tua yang kalem, lengkap dengan form email dan password serta tombol daftar untuk pengguna baru. Aplikasi ini saya uji langsung menggunakan emulator Pixel 9a di Android Studio.", tech: ["AndroidStudio","PHP", "JavaScript"], demo: "#", github: "https://github.com/username/toko-online" },
+    { id: "web-sembako", name: "website kasir toko sembako", image: "assets/images/projects/project3_1.png",gallery: [
+    "assets/images/projects/project3_1.png",
     "assets/images/projects/project3.png",
-    "assets/images/projects/Project1.png"
-  ], desc: "website toko sembako.", long: "website toko sembako yang responsif dengan fitur kasir dan rekap data mulai dari harian hingga tahunan.", tech: ["PHP", "MySQL"], demo: "#", github: "https://github.com/username/absensi" }
+    "assets/images/projects/project3_2.png"
+  ], desc: "website toko sembako.", long: "WARUNGKU adalah website kasir dan pengelolaan stok warung sembako yang saya bangun sebagai proyek mandiri. Fitur utamanya meliputi kasir (POS) dengan pencarian barang dan scan barcode, manajemen data barang, kategori, dan stok, riwayat serta laporan penjualan dan keuangan, hingga pengelolaan data karyawan. Dashboard-nya menampilkan ringkasan penjualan harian, grafik, dan peringatan otomatis untuk barang yang stoknya menipis. Sistem ini punya dua peran pengguna, yaitu admin dan kasir, dengan tampilan bernuansa hijau yang bersih dan mudah dipakai.", tech: ["PHP", "MySQL"], demo: "#", github: "https://github.com/username/absensi" }
   ],
   certificates: [
     { name: "Web Development", issuer: "BNSP", year: 2026, image: "assets/images/certificates/cert1.jpg", link: "assets/images/certificates/cert1.jpg" },
