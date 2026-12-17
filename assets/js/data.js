@@ -54,6 +54,7 @@ const PORTFOLIO = {
   certificates: [
     { name: "Web Development", issuer: "BNSP", year: 2026, image: "assets/images/certificates/cert1.jpg", link: "assets/images/certificates/cert1.jpg" },
     { name: "Kuliah Kerja Praktek", issuer: "DISKOMINFO", year: 2024, image: "assets/images/certificates/sertif.jpeg", link: "assets/images/certificates/sertif.jpeg" },
+    { name: "Intro to Data Analytics", issuer: "REVOU Mini Course", year: 2026, image: "assets/images/certificates/sertif2.jpg", link: "assets/images/certificates/sertif2.jpg" },
     
   ]
 };
